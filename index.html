@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayman Skaik | Music Soul</title>
+<meta name="description" content="Ayman Skaik, Music Soul. Watch the latest music videos and learn about Masar LC.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { night:'#15100c', wood:'#221a13', amber:'#e8a93a', cream:'#f3e9d8', muted:'#b5a590' },
+  fontFamily: { display:['"Bodoni Moda"','Georgia','serif'], body:['Manrope','system-ui','sans-serif'] }
+}}}
+</script>
+<style>
+  section[id]{scroll-margin-top:5rem}
+  :focus-visible{outline:2px solid #e8a93a;outline-offset:3px}
+  .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+  .js .reveal.show{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body class="bg-night text-cream font-body antialiased">
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="fixed inset-x-0 top-0 z-50 bg-night/90 backdrop-blur border-b border-amber/20">
+  <nav class="max-w-6xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+    <a href="#home" class="font-display text-2xl">Ayman Skaik <span class="font-body text-sm text-amber ml-2">Masar LC</span></a>
+    <button id="menuBtn" class="md:hidden border border-amber/40 rounded px-3 py-1" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu" class="hidden md:flex w-full md:w-auto flex-col md:flex-row gap-4 md:gap-8 text-muted">
+      <li><a class="hover:text-amber" href="#home">Home</a></li>
+      <li><a class="hover:text-amber" href="#videos">Videos</a></li>
+      <li><a class="hover:text-amber" href="#about">About</a></li>
+      <li><a class="hover:text-amber" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+  <canvas id="strings" class="absolute inset-0 w-full h-full" aria-hidden="true"></canvas>
+  <div class="relative max-w-6xl mx-auto w-full px-5 pt-24 pointer-events-none">
+    <h1 class="font-display leading-[0.95] text-6xl sm:text-8xl lg:text-9xl">Ayman<br>Skaik</h1>
+    <p class="font-display italic text-3xl sm:text-5xl text-amber mt-6">Music Soul</p>
+    <p class="max-w-md mt-5 text-muted text-lg">Melodies made with feeling. Press play and stay a while.</p>
+    <div class="mt-8 flex flex-wrap gap-4 pointer-events-auto">
+      <a href="https://youtube.com/@aymanskaik" target="_blank" rel="noopener" class="bg-amber text-night font-bold px-7 py-3 rounded-full hover:bg-cream transition">Watch on YouTube</a>
+      <a href="#videos" class="border border-amber/50 px-7 py-3 rounded-full hover:border-amber transition">Browse videos</a>
+    </div>
+  </div>
+</section>
+
+<section id="videos" class="py-24 bg-wood">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="reveal font-display text-4xl sm:text-5xl">Latest videos</h2>
+    <p id="status" class="mt-3 text-muted" aria-live="polite"></p>
+    <div id="grid" class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3"></div>
+    <div class="text-center mt-10">
+      <button id="moreBtn" class="hidden border border-amber text-amber px-7 py-3 rounded-full hover:bg-amber hover:text-night transition">Load more videos</button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-28">
+  <div class="reveal max-w-6xl mx-auto px-5 grid gap-10 md:grid-cols-2">
+    <h2 class="font-display text-4xl sm:text-6xl leading-tight">A path shaped by sound</h2>
+    <div class="space-y-5 text-muted text-lg leading-relaxed">
+      <!-- EDIT: replace with your own story -->
+      <p>Ayman Skaik’s musical journey starts with a simple belief: music should be felt before it is explained. Music Soul is the home for that feeling, a place to share performances, ideas and moments in sound.</p>
+      <p>Masar LC is part of that journey. “Masar” (مسار) is Arabic for path, a fitting word for work that keeps learning and moving forward.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-24 bg-wood text-center px-5">
+  <div class="reveal">
+    <h2 class="font-display text-4xl sm:text-5xl">Get in touch</h2>
+    <p class="mt-4 text-muted">For collaborations, bookings or a kind word.</p>
+    <!-- EDIT: your email -->
+    <a href="mailto:hello@example.com" class="inline-block mt-6 text-xl sm:text-2xl text-amber underline underline-offset-8">hello@example.com</a>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-amber/20 py-12 px-5 text-center">
+  <a href="https://youtube.com/@aymanskaik?sub_confirmation=1" target="_blank" rel="noopener" class="inline-block bg-red-600 text-white font-bold px-6 py-3 rounded-full hover:bg-red-500">Subscribe on YouTube</a>
+  <div class="mt-6 flex justify-center flex-wrap gap-6 text-muted">
+    <a class="hover:text-amber" href="https://youtube.com/@aymanskaik" target="_blank" rel="noopener">YouTube</a>
+    <!-- EDIT: add your profile addresses -->
+    <a class="hover:text-amber" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a class="hover:text-amber" href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+    <a class="hover:text-amber" href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+  </div>
+  <p class="mt-8 text-sm text-muted">Copyright © 2026 Ayman Skaik - All Rights Reserved.</p>
+</footer>
+
+<script>
+/* ========= YOUR SETTINGS ========= */
+const CONFIG = {
+  API_KEY: 'YOUR_API_KEY',
+  CHANNEL_ID: 'YOUR_CHANNEL_ID',   // starts with "UC"
+  HANDLE: '@aymanskaik',           // used if CHANNEL_ID is not set
+  VIDEO_IDS: [],                   // manual option, e.g. ['abc123XYZ_0']
+  PER_PAGE: 9
+};
+/* ================================= */
+const $ = id => document.getElementById(id);
+const hasKey = CONFIG.API_KEY && CONFIG.API_KEY !== 'YOUR_API_KEY';
+const hasChannel = /^UC[\w-]{22}$/.test(CONFIG.CHANNEL_ID);
+let uploadsId = hasChannel ? 'UU' + CONFIG.CHANNEL_ID.slice(2) : '';
+let nextPage = '';
+
+function addVideo(src, title, wide) {
+  const card = document.createElement('figure');
+  if (wide) card.className = 'sm:col-span-2 lg:col-span-3 w-full max-w-4xl mx-auto';
+  const frame = document.createElement('iframe');
+  Object.assign(frame, { src, title, loading: 'lazy', allowFullscreen: true,
+    allow: 'accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share',
+    referrerPolicy: 'strict-origin-when-cross-origin',
+    className: 'w-full aspect-video rounded-lg bg-night' });
+  const caption = document.createElement('figcaption');
+  caption.className = 'mt-3 font-semibold';
+  caption.textContent = title;
+  card.append(frame, caption);
+  $('grid').append(card);
+}
+
+function showFallback() {
+  $('grid').innerHTML = '';
+  $('moreBtn').classList.add('hidden');
+  if (CONFIG.VIDEO_IDS.length) {
+    CONFIG.VIDEO_IDS.forEach((id, i) => addVideo('https://www.youtube.com/embed/' + id, 'Video ' + (i + 1)));
+  } else if (uploadsId) {
+    addVideo('https://www.youtube.com/embed/videoseries?list=' + uploadsId, 'Latest uploads', true);
+  } else {
+    for (let i = 0; i < 6; i++) {
+      $('grid').insertAdjacentHTML('beforeend',
+        `<a href="https://youtube.com/@aymanskaik" target="_blank" rel="noopener" class="group block">
+          <span class="flex aspect-video items-center justify-center rounded-lg border border-amber/30 bg-night group-hover:border-amber">
+            <span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber text-night text-xl">▶</span>
+          </span>
+          <span class="block mt-3 text-muted">Watch on the YouTube channel</span>
+        </a>`);
+    }
+  }
+}
+
+async function api(path, params) {
+  const url = 'https://www.googleapis.com/youtube/v3/' + path + '?' + new URLSearchParams({ ...params, key: CONFIG.API_KEY });
+  const res = await fetch(url);
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error?.message || res.status);
+  return data;
+}
+
+async function loadVideos() {
+  $('moreBtn').disabled = true;
+  try {
+    if (!uploadsId) {
+      const ch = await api('channels', { part: 'contentDetails', forHandle: CONFIG.HANDLE });
+      uploadsId = ch.items[0].contentDetails.relatedPlaylists.uploads;
+    }
+    const data = await api('playlistItems', { part: 'snippet', playlistId: uploadsId,
+      maxResults: CONFIG.PER_PAGE, ...(nextPage && { pageToken: nextPage }) });
+    data.items
+      .filter(v => !['Private video', 'Deleted video'].includes(v.snippet.title))
+      .forEach(v => addVideo('https://www.youtube.com/embed/' + v.snippet.resourceId.videoId, v.snippet.title));
+    nextPage = data.nextPageToken || '';
+    $('moreBtn').classList.toggle('hidden', !nextPage);
+    $('status').textContent = '';
+  } catch (err) {
+    console.error('YouTube API:', err);
+    $('status').textContent = 'The video list could not load. Visit the YouTube channel to watch.';
+    if (!$('grid').children.length) showFallback();
+  }
+  $('moreBtn').disabled = false;
+}
+
+if (hasKey) { $('status').textContent = 'Loading videos…'; loadVideos(); } else showFallback();
+$('moreBtn').addEventListener('click', loadVideos);
+
+// Mobile menu
+function setMenu(open) {
+  $('menu').classList.toggle('hidden', !open);
+  $('menu').classList.toggle('flex', open);
+  $('menuBtn').setAttribute('aria-expanded', open);
+}
+$('menuBtn').addEventListener('click', () => setMenu($('menu').classList.contains('hidden')));
+$('menu').addEventListener('click', e => { if (e.target.tagName === 'A') setMenu(false); });
+
+// Scroll reveal
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); }
+}), { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Hero strings: they vibrate when the pointer or a finger crosses them
+const canvas = $('strings'), ctx = canvas.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const energy = [0, 26, 0, 18, 0, 10];
+let w, h;
+const stringY = i => h * (0.2 + i * 0.13);
+function resize() {
+  w = canvas.width = canvas.offsetWidth;
+  h = canvas.height = canvas.offsetHeight;
+  draw(0);
+}
+function draw(t) {
+  ctx.clearRect(0, 0, w, h);
+  energy.forEach((a, i) => {
+    const y = stringY(i);
+    ctx.beginPath();
+    ctx.moveTo(0, y);
+    ctx.quadraticCurveTo(w / 2, y + (still ? 0 : Math.sin(t / (28 + i * 4)) * a * 2), w, y);
+    ctx.strokeStyle = `rgba(232,169,58,${0.18 + Math.min(a / 40, 0.5)})`;
+    ctx.lineWidth = 2.5 - i * 0.3;
+    ctx.stroke();
+    energy[i] *= 0.975;
+  });
+}
+function animate(t) { draw(t); requestAnimationFrame(animate); }
+$('home').addEventListener('pointermove', e => {
+  const y = e.clientY - canvas.getBoundingClientRect().top;
+  energy.forEach((_, i) => { if (Math.abs(y - stringY(i)) < 12) energy[i] = 28; });
+});
+addEventListener('resize', resize);
+resize();
+if (!still) requestAnimationFrame(animate);
+</script>
+</body>
+</html>
